@@ -1,5 +1,7 @@
 *{margin: 0;padding: 0;box-sizing: border-box;} 
-body{font-family:"Inter", sans-serif;}
+body{font-family:"Inter", sans-serif;
+    .container { width: min(1200px, 92%); margin-inline: auto; }
+}
 
 :root{
 
@@ -16,9 +18,8 @@ body{font-family:"Inter", sans-serif;}
     padding: 1rem 3.5rem; 
     background: var(--bg-color);
 }
-.navbar h1{font-size:20px; text-transform: capitalize;
+.navbar h1{font-size: clamp(14px,16px,20px); text-transform: capitalize;
             color: var(--primary);font-weight:900;}
-.hamburger{display: none;}
 .nav{
     display: flex;gap: 3.5rem; 
     list-style: none;
@@ -26,7 +27,7 @@ body{font-family:"Inter", sans-serif;}
 .nav li a{
     text-decoration: none;
     color: var(--gray);
-    font-size: 16px; font-weight: 600;text-transform: capitalize;
+    font-size: clamp(12px,14px,16px); font-weight: 600;text-transform: capitalize;
 }
 .btn{ padding: 1rem 1.5rem; border-radius: 30px; border: none;
     font-size: 14px; font-weight: 900;text-transform: capitalize;
@@ -59,7 +60,7 @@ width: 100%;
 .btn-hero .btn:nth-child(1){background:var(--primary); color: white;}
 .btn-hero .btn:nth-child(2){border: 1px solid gainsboro; background: none;}
 .count{margin-top: 38px;
-    display: flex;gap:36px; unicode-bidi: isolate;}
+    display: flex;gap:36px;}
 .count h3{font-size: 24px;}    
 .count p{font-size: smaller;}
 .hero-right{display: flex; align-items: center;justify-content: center;}
@@ -76,7 +77,7 @@ width: 100%;
 .title{text-align: center;}
 .title h6{color: var(--primary);font-size: 13px;font-weight: 800;letter-spacing: 2px;}
 .title h1{margin: 10px 0 36px;font-size: 34px;letter-spacing: -.8px;}
-.grid{display: grid;grid-template-columns: auto 1fr auto; gap: 22px;}
+.grid{display: grid;grid-template-columns:repeat(3,1fr); gap: 22px;}
 .grid-1{border: 1px solid gainsboro;
     padding: 26px; border-radius: 18px;
     display: flex;flex-direction: column;justify-content: first baseline;gap: 18px;
@@ -95,3 +96,19 @@ width: 100%;
     padding: 22px 24px;
 }
 .foother p{font-size: smaller;color: #64748b;}
+
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; padding: 3rem 1.5rem; }
+  .grid { grid-template-columns: 1fr; }
+  .cta { flex-direction: column; text-align: center; gap: 20px; }
+  .hero-left h1 { font-size: 36px; }
+  .btn{padding: .8rem 1rem;}
+  .hero-left{text-align: center;}
+  .hero-left p{max-width: 100%;}
+  .count{justify-content: center; padding-bottom: 4rem;}
+}
+@media (max-width: 480px) {
+  .navbar { padding: 1rem 1.25rem; }
+  .nav { display: none; } /* tombol Hubungi Kami tetap tampil */
+  .foother{justify-content: center; flex-direction: column;gap: 1rem;}
+}
