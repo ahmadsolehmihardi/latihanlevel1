@@ -2,7 +2,7 @@
 body{font-family:"Inter", sans-serif;
     
 }
-
+.container { width: min(1200px, 92%); margin-inline: auto; }
 :root{
 
     --primary : #0f766e;
@@ -18,7 +18,7 @@ body{font-family:"Inter", sans-serif;
     padding: 1rem 3.5rem; 
     background: var(--bg-color);
 }
-.navbar h1{font-size: clamp(14px,16px,20px); text-transform: capitalize;
+.logo{font-size: clamp(14px,16px,20px); text-transform: capitalize;
             color: var(--primary);font-weight:900;}
 .nav{
     display: flex;gap: 3.5rem; 
@@ -37,15 +37,13 @@ body{font-family:"Inter", sans-serif;
 }
 
 /* hero section */
-.hero{
-    display: grid;grid-template-columns: 1fr 1fr;
-    padding: 4.5rem 3.5rem;
-    background: var(--bg-color);
-}
+.hero{background: var(--bg-color);}
+.heroSection{display: grid;grid-template-columns: 1fr 1fr;
+    padding: 4.5rem 3.5rem;}
 .hero-left{
 width: 100%;
 }
-.hero-left h2{
+.badge{
     font-size: 13px;font-weight: 700;
     background: #ccfbf1;color: var(--primary);
     display: inline-block;
@@ -73,9 +71,9 @@ width: 100%;
 }
 
 /* card section */
-.card{padding: 72px 24px 80px; .container { width: min(1200px, 92%); margin-inline: auto; }}
+.card{padding: 72px 24px 80px;}
 .title{text-align: center;}
-.title h6{color: var(--primary);font-size: 13px;font-weight: 800;letter-spacing: 2px;}
+.label{color: var(--primary);font-size: 13px;font-weight: 800;letter-spacing: 2px;}
 .title h2{margin: 10px 0 36px;font-size: 34px;letter-spacing: -.8px;}
 .grid{display: grid;grid-template-columns:repeat(3,1fr); gap: 22px;}
 .grid-1{border: 1px solid gainsboro;
